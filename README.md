@@ -1,0 +1,43 @@
+💬 Mini_whatsapp
+
+Mini_whatsapp is a simple real-time style chat application built with Node.js, Express, MongoDB, EJS, and JavaScript.
+Users can create chats, send messages, edit them, and delete them — similar to basic WhatsApp functionality.
+
+🚀 Features
+
+✅ Create a new chat
+
+✅ Send messages (with sender & receiver name)
+
+✅ Edit/update messages
+
+✅ Delete messages
+
+✅ View all chats
+
+✅ Clean and simple UI using EJS & CSS
+
+✅ MongoDB database integration
+
+🛠️ Tech Stack
+
+Backend: Node.js, Express.js
+
+Database: MongoDB
+
+Frontend: EJS, HTML, CSS
+
+Language: JavaScript
+
+📁 Project Structure
+Mini_whatsapp/
+│── models/
+│    └── chat.js
+│── views/
+│    ├── index.ejs
+│    ├── new.ejs
+│    ├── edit.ejs
+│── public/
+│    └── style.css
+│── app.js
+│── package.json
