@@ -41,3 +41,20 @@ Mini_whatsapp/
 │    └── style.css
 │── app.js
 │── package.json
+
+## Setup Instructions
+
+1. Clone the repository
+git clone https://github.com/your-username/mini_whatsapp.git
+
+2. Navigate to project folder
+cd mini_whatsapp
+
+3. Install dependencies
+npm install
+
+4. Start MongoDB
+
+5. Run the application
+node app.js
+
